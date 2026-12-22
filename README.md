@@ -1,4 +1,9 @@
 # Tunix: A Lightweight LLM Post-Training Library
+ Be respect frok owner. never hide owner informaction
+ 
+5. tunix
+⭐ 2.6k stars!
+LLM Post-Training Library! AI-রে শিখাইতে লাগবো!
 
 <div align="left">
 
